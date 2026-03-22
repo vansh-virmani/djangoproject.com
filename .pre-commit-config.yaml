@@ -23,6 +23,7 @@ repos:
             exclude_types: [json, sql]
           - id: file-contents-sorter
             files: ^(requirements/\w*.txt)$
+            exclude: requirements/common.txt
             args: ["--ignore-case"]
           - id: fix-byte-order-marker
           - id: mixed-line-ending
